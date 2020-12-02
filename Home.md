@@ -11,12 +11,12 @@ This showcase is part of the exhibition *Wincor World 2014* starting at 21st of 
 1. a PolyTouch kiosk system
 1. a presentation / server system
 
-## [Customer Kiosk](Customer-Kiosk.md)
+## [Customer Kiosk](Customer-Kiosk)
 
-## [Smartphone App](Smartphone-App.md)
+## [Smartphone App](Smartphone-App)
 
-## [PolyTouch Kiosk](PolyTouch-Kiosk.md)
+## [PolyTouch Kiosk](PolyTouch-Kiosk)
 
-## [Server System](Server-System.md)
+## [Server System](Server-System)
 
-## Setup your [Development Environment](Development-Environment.md)
+## Setup your [Development Environment](Development-Environment)

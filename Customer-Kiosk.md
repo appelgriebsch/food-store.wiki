@@ -31,7 +31,7 @@ The Beetle Fusion Kiosk terminal has the following HW specs:
 * 2D barcode scanner
 * **OS**: Windows PosReady
 
-The kiosk application is an web-based application that will be started w/ system startup automatically. The server-side components will be hosted on the [server system](Server System.md). The kiosk application communicates w/ the server via a REST API.
+The kiosk application is an web-based application that will be started w/ system startup automatically. The server-side components will be hosted on the [server system](Server System). The kiosk application communicates w/ the server via a REST API.
 
 ### Open Points
 

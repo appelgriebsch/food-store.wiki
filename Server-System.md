@@ -12,7 +12,7 @@ The dedicated server / presentation system will be used to:
 
 Following SW setup is required:
 
-1. Apache CouchDB >= 1.5.0 - for details check [database documentation](Database-Documentation.md)
-1. Node.js >= 0.10.21 - for details check the [REST API](REST-API.md)
+1. Apache CouchDB >= 1.5.0 - for details check [database documentation](Database-Documentation)
+1. Node.js >= 0.10.21 - for details check the [REST API](REST-API)
 1. Process Manager for node.js on production system (e.g. pm2.io (*nix), NSSM (Windows))
-1. [Exchanged QR Code Data](QR-Codes.md)
+1. [Exchanged QR Code Data](QR-Codes)
